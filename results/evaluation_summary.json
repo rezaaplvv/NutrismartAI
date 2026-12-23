@@ -1,0 +1,22 @@
+{
+  "num_scenarios": 12,
+  "dataset_size": 10000,
+  "breakfast_count": 2500,
+  "main_meal_count": 7500,
+  "baseline_1d": {
+    "avg_multi_match_pct": 59.588401855055345,
+    "mae_calories": 124.3037479166667,
+    "mae_protein_g": 29.37175539322917,
+    "mae_carbs_g": 39.267163771527784,
+    "mae_fat_g": 22.91787361111111,
+    "avg_latency_ms": 5.007716669448807
+  },
+  "upgraded_4d": {
+    "avg_multi_match_pct": 88.86282411490008,
+    "mae_calories": 41.85652965277776,
+    "mae_protein_g": 7.633362079687505,
+    "mae_carbs_g": 9.247207701388886,
+    "mae_fat_g": 4.0832390196759265,
+    "avg_latency_ms": 19.227291665932473
+  }
+}

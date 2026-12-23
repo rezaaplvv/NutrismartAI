@@ -1,4 +1,18 @@
+# Large raw/intermediate datasets (keep only nutrismart_recipes.csv for cloud deployment)
 data/*.csv
+!data/nutrismart_recipes.csv
 data/final_recipes.csv
+
+# Python environments & cache
 venv/
 __pycache__/
+*.pyc
+
+# Personal reports, templates, and drafts (do not push to GitHub)
+Laporan Dian/
+Laporan Rachelia/
+Laporan Reza/
+Template_Laporan/
+*.docx
+*.pdf
+DRAFT_LAPORAN.md
